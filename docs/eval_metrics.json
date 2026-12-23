@@ -1,0 +1,10 @@
+{
+  "documents_tested": 35,
+  "skew_mae_deg": 0.15,
+  "table_roi_detection_pct": 100.0,
+  "invoice_no_accuracy_pct": 100.0,
+  "hs_code_accuracy_pct": 100.0,
+  "cartons_accuracy_pct": 100.0,
+  "weights_accuracy_pct": 100.0,
+  "arithmetic_mismatch_recall_pct": 100.0
+}
